@@ -1,4 +1,4 @@
-# calvinx marketplace — `pptxgenjs-decks`
+# calvinchengx marketplace — `pptxgenjs-decks`
 
 A Claude Code plugin for building **PowerPoint-safe decks with pptxgenjs**.
 
@@ -25,7 +25,7 @@ From this repo (local path):
 
 ```
 /plugin marketplace add ~/calvinchengx/pptxgenjs-decks-plugin
-/plugin install pptxgenjs-decks@calvinx
+/plugin install pptxgenjs-decks@calvinchengx
 ```
 
 Or, once pushed to GitHub, point `marketplace add` at the repo URL instead. To

@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "calvinx",
+  "name": "calvinchengx",
   "description": "Calvin Cheng's Claude Code plugins.",
   "owner": {
     "name": "Calvin Cheng"
