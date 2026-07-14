@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "calvinx",
+  "description": "Calvin Cheng's Claude Code plugins.",
+  "owner": {
+    "name": "Calvin Cheng"
+  },
+  "plugins": [
+    {
+      "name": "pptxgenjs-decks",
+      "description": "Build PowerPoint (.pptx) decks with pptxgenjs that open without the 'needs repair' dialog. Bundles a drop-in fix + regression guard and the diagnosis knowledge behind it.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Calvin Cheng"
+      },
+      "category": "productivity",
+      "source": "./plugins/pptxgenjs-decks",
+      "keywords": ["pptx", "powerpoint", "pptxgenjs", "slides", "presentation"]
+    }
+  ]
+}
