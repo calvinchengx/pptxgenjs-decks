@@ -21,16 +21,18 @@ A single plugin, `pptxgenjs-decks`, containing the `pptxgenjs-decks` skill:
 
 ## Install
 
-From this repo (local path):
+This plugin is distributed through the **`calvinchengx` marketplace**
+(https://github.com/calvinchengx/claude-plugins), which lists all of Calvin's
+Claude Code plugins:
 
 ```
-/plugin marketplace add ~/calvinchengx/pptxgenjs-decks-plugin
+/plugin marketplace add calvinchengx/claude-plugins
 /plugin install pptxgenjs-decks@calvinchengx
 ```
 
-Or, once pushed to GitHub, point `marketplace add` at the repo URL instead — the
-plugin `source` is `"./"` (the repo root is the plugin), so it resolves the same
-way locally and from GitHub.
+This repo IS the plugin (the marketplace references it by `github` source), so
+`.claude-plugin/plugin.json` lives at the root and there is no per-repo
+`marketplace.json`.
 
 ## Use
 

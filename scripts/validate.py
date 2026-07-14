@@ -23,16 +23,16 @@ def check(name, ok, detail=""):
 
 read = lambda p: open(p, encoding="utf-8").read()
 
-# ---------- 1. Manifests ----------
-print("Manifests:")
-mk = json.load(open(MARKET, encoding="utf-8"))
+# ---------- 1. Manifest ----------
+# This repo is a plugin only; the marketplace that lists it lives in the central
+# calvinchengx/claude-plugins repo, so there is no marketplace.json here.
+print("Manifest:")
 pl = json.load(open(PLUGIN, encoding="utf-8"))
-check("marketplace name is calvinchengx (GitHub org, not calvinx)", mk.get("name") == "calvinchengx", mk.get("name"))
-check("marketplace lists exactly one plugin", len(mk.get("plugins", [])) == 1)
-entry = (mk.get("plugins") or [{}])[0]
-check("plugin entry source is './' (repo root is the plugin)", entry.get("source") == "./", entry.get("source"))
-check("plugin entry name matches plugin.json", entry.get("name") == pl.get("name") == "pptxgenjs-decks")
+check("no per-repo marketplace.json (central marketplace owns it)", not os.path.exists(MARKET))
+check("plugin name is pptxgenjs-decks", pl.get("name") == "pptxgenjs-decks", pl.get("name"))
 check("plugin.json has name/version/description", all(pl.get(k) for k in ("name", "version", "description")))
+check("author/homepage use calvinx.com (domain brand)",
+      "calvinx.com" in json.dumps(pl))
 
 # ---------- 2. Skill package layout ----------
 print("Skill layout:")
