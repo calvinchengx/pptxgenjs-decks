@@ -1,7 +1,6 @@
 ---
 name: pptxgenjs-decks
 description: Use when generating, building, or editing PowerPoint (.pptx) decks programmatically with pptxgenjs (Node.js) — code-generated slide decks, presentations, or pitch decks in JavaScript/TypeScript. Ensures the output opens in PowerPoint WITHOUT the "found a problem with content … Repair" dialog, which pptxgenjs 4.x otherwise triggers on any multi-slide deck. Not for python-pptx (use the built-in `pptx` skill for that) or for reading existing .pptx.
-version: 1.0.0
 ---
 
 # Building PowerPoint-safe decks with pptxgenjs

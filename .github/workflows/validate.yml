@@ -1,0 +1,36 @@
+name: Validate plugin
+
+on:
+  push:
+    paths:
+      - "skills/**"
+      - ".claude-plugin/**"
+      - "scripts/**"
+      - ".github/workflows/validate.yml"
+  pull_request:
+    paths:
+      - "skills/**"
+      - ".claude-plugin/**"
+      - "scripts/**"
+      - ".github/workflows/validate.yml"
+  workflow_dispatch: {}
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Static validation (manifests, skill package, helper structure)
+        run: python3 scripts/validate.py
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Functional regression test (build a deck, prove the fix works)
+        run: |
+          npm install --no-save pptxgenjs@4.0.1
+          node scripts/smoke.js

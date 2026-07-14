@@ -28,10 +28,9 @@ From this repo (local path):
 /plugin install pptxgenjs-decks@calvinchengx
 ```
 
-Or, once pushed to GitHub, point `marketplace add` at the repo URL instead. To
-distribute widely, change the plugin `source` in
-`.claude-plugin/marketplace.json` from the local `"./plugins/pptxgenjs-decks"`
-to a `git-subdir` source (see the Claude Code marketplace docs).
+Or, once pushed to GitHub, point `marketplace add` at the repo URL instead — the
+plugin `source` is `"./"` (the repo root is the plugin), so it resolves the same
+way locally and from GitHub.
 
 ## Use
 
